@@ -9,12 +9,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
     steps:
       - uses: actions/checkout@v6
       - uses: astral-sh/setup-uv@v7
         with:
-          version: ">=0.10.0,<0.11.0"
+          version: ">=0.13.0,<0.14.0"
           enable-cache: true
           python-version: ${{ matrix.python-version }}
       - run: uv sync
