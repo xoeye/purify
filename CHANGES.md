@@ -1,3 +1,7 @@
+## 0.3.1
+
+- Added support for Python 3.15.
+
 ## 0.3.0
 
 - Added support for Python 3.11, 3.12, 3.13, and 3.14.
